@@ -19,9 +19,9 @@ version = "0.1.0"
 [tool.poetry.dependencies]
 google-cloud-storage = "^2.19.0"
 nodriver = "^0.38"
-python = "~3.12"
 numpy = "^2.2.0"
 pandas = "^2.2.3"
+python = "~3.12"
 python-dateutil = "^2.9.0.post0"
 scrapy = "^2.12.0"
 scrapy-fake-useragent = "^1.4.4"
@@ -60,7 +60,7 @@ lint.select = [
   # ruff
   "RUF",
   "T10",
-  "TC",
+  "TCH",
   "TID",
   "W"
 ]
