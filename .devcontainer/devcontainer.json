@@ -45,12 +45,5 @@
       }
     }
   },
-  "features": {
-    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {},
-    "ghcr.io/devcontainers/features/rust:1": {}
-  },
-  "hostRequirements": {
-    "gpu": "optional"
-  },
   "postCreateCommand": "bash ./.devcontainer/post_create.sh"
 }
